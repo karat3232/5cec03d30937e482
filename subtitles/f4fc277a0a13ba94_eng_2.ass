@@ -1,0 +1,388 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: abcasahi  [http://www.crunchyroll.com/user/abcasahi]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Italics,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0022,0
+Style: DefaultLow,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: On Top Italics,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,-1,0,0,100,100,0,0,1,2,1,8,0020,0020,0022,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.12,0:00:03.00,Default,,0000,0000,0000,,Huh?!
+Dialogue: 0,0:00:03.00,0:00:05.04,Default,,0000,0000,0000,,George Beresford...?
+Dialogue: 0,0:00:05.04,0:00:07.75,Default,,0000,0000,0000,,Yeah, do you remember him?
+Dialogue: 0,0:00:07.75,0:00:11.30,Default,,0000,0000,0000,,How could I forget someone so annoying?
+Dialogue: 0,0:00:11.30,0:00:18.18,Default,,0000,0000,0000,,His company, Bad Dwarf, is doing a\Ncompetition for unpublished games soon.
+Dialogue: 0,0:00:18.18,0:00:22.44,Default,,0000,0000,0000,,Good games have a chance\Nto get published, but...
+Dialogue: 0,0:00:23.44,0:00:25.94,Default,,0000,0000,0000,,Why are you telling me this?
+Dialogue: 0,0:00:25.94,0:00:31.15,Default,,0000,0000,0000,,Well, he called me the other day.
+Dialogue: 0,0:00:31.15,0:00:35.36,Default,,0000,0000,0000,,Yes, send a message to\Nthat fledgling designer for me:
+Dialogue: 0,0:00:35.36,0:00:39.91,Default,,0000,0000,0000,,I haven't played your game yet.
+Dialogue: 0,0:00:41.54,0:00:44.12,Default,,0000,0000,0000,,Haven't played yet...
+Dialogue: 0,0:00:44.12,0:00:47.75,Default,,0000,0000,0000,,So he's challenging me to show him my game.
+Dialogue: 0,0:00:47.75,0:00:52.05,Default,,0000,0000,0000,,Oh, um, I mean, it's totally up\Nto you whether you want to join.
+Dialogue: 0,0:00:52.05,0:00:56.72,Default,,0000,0000,0000,,School starts tomorrow. You won't\Nhave any time to make games, right?
+Dialogue: 0,0:02:29.48,0:02:31.15,Default,,0000,0000,0000,,{\an8}"Episode 11: A Game By Everyone" {\an}
+Dialogue: 0,0:02:31.15,0:02:32.48,Default,,0000,0000,0000,,{\an8}"Episode 11: A Game By Everyone"\NWhat?!{\an}
+Dialogue: 0,0:02:32.48,0:02:33.44,Default,,0000,0000,0000,,{\an8}"Episode 11: A Game By Everyone"\NYou're participating in a competition?{\an}
+Dialogue: 0,0:02:33.44,0:02:34.40,Default,,0000,0000,0000,,{\an8}You're participating in a competition?{\an}
+Dialogue: 0,0:02:34.40,0:02:35.23,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:02:35.23,0:02:38.70,Default,,0000,0000,0000,,What exactly is a competition?
+Dialogue: 0,0:02:38.70,0:02:44.16,Default,,0000,0000,0000,,In this case, competition means that\Nthey're accepting game submissions
+Dialogue: 0,0:02:44.16,0:02:46.45,Default,,0000,0000,0000,,and will choose which game is best.
+Dialogue: 0,0:02:46.45,0:02:48.50,Default,,0000,0000,0000,,Sort of like a contest, I guess.
+Dialogue: 0,0:02:48.50,0:02:50.50,Default,,0000,0000,0000,,I see!
+Dialogue: 0,0:02:50.50,0:02:54.09,Default,,0000,0000,0000,,That's impressive! Which competition is this?
+Dialogue: 0,0:02:54.09,0:02:56.09,Default,,0000,0000,0000,,The one by Bad Dwarf, in the US.
+Dialogue: 0,0:02:56.09,0:02:57.97,Default,,0000,0000,0000,,Oh! Bad Dwarf!
+Dialogue: 0,0:02:57.97,0:03:02.72,Default,,0000,0000,0000,,But there will be professional authors\Nin that competition, too, right?
+Dialogue: 0,0:03:02.72,0:03:05.64,Default,,0000,0000,0000,,Of course, I don't think I have a chance to win.
+Dialogue: 0,0:03:05.64,0:03:08.27,Default,,0000,0000,0000,,Maybe they'll completely ignore me.
+Dialogue: 0,0:03:08.27,0:03:10.94,Default,,0000,0000,0000,,But at any rate, I decided\Nnot to run away from this.
+Dialogue: 0,0:03:10.94,0:03:13.73,Default,,0000,0000,0000,,No matter how it ends.
+Dialogue: 0,0:03:13.73,0:03:15.44,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}...
+Dialogue: 0,0:03:15.44,0:03:20.20,Default,,0000,0000,0000,,So... I was hoping to ask you\Nthree to help me test the game.
+Dialogue: 0,0:03:20.20,0:03:21.78,Default,,0000,0000,0000,,Can you help me...?
+Dialogue: 0,0:03:21.78,0:03:24.62,Default,,0000,0000,0000,,You don't have to ask!
+Dialogue: 0,0:03:24.62,0:03:27.54,Default,,0000,0000,0000,,Yes, I'm looking forward to Midori's game!
+Dialogue: 0,0:03:30.12,0:03:34.42,Default,,0000,0000,0000,,{\i1}One Room{\i0}, version two.\NThe game system was improved overall.
+Dialogue: 0,0:03:34.42,0:03:35.50,Default,,0000,0000,0000,,Wow...
+Dialogue: 0,0:03:35.50,0:03:37.76,Default,,0000,0000,0000,,It looks more game-like than before!
+Dialogue: 0,0:03:37.76,0:03:39.80,Default,,0000,0000,0000,,These cards are furniture.
+Dialogue: 0,0:03:39.80,0:03:44.14,Default,,0000,0000,0000,,Yes. The goal of the game is\Nto collect furniture for your room.
+Dialogue: 0,0:03:44.14,0:03:48.35,Default,,0000,0000,0000,,First, you deal ten cards\Nfrom the top of the deck...
+Dialogue: 0,0:03:48.35,0:03:52.40,Default,,0000,0000,0000,,...and that's the basic flow.
+Dialogue: 0,0:03:52.40,0:03:53.94,Default,,0000,0000,0000,,Emmy, do you get it?
+Dialogue: 0,0:03:53.94,0:03:56.36,Default,,0000,0000,0000,,Yes, I understand!
+Dialogue: 0,0:03:56.36,0:04:00.61,Default,,0000,0000,0000,,You work to make money\Nand buy furniture for your room.
+Dialogue: 0,0:04:00.61,0:04:04.03,Default,,0000,0000,0000,,Furniture items have points,\Nand bonuses are given
+Dialogue: 0,0:04:04.03,0:04:08.37,Default,,0000,0000,0000,,by getting same-colored\Nfurniture or by completing a set.
+Dialogue: 0,0:04:08.37,0:04:15.50,Default,,0000,0000,0000,,Yes. The big difference from the first version\Nis that there are more ways to score points.
+Dialogue: 0,0:04:15.50,0:04:19.76,Default,,0000,0000,0000,,Of course, getting expensive furniture\Nis a good way to score a lot of points.
+Dialogue: 0,0:04:19.76,0:04:23.59,Default,,0000,0000,0000,,There are more furniture types than before!
+Dialogue: 0,0:04:23.59,0:04:25.26,Default,,0000,0000,0000,,And we have pets now, too!
+Dialogue: 0,0:04:25.26,0:04:29.10,Default,,0000,0000,0000,,The work schedule is a chart now, too.
+Dialogue: 0,0:04:29.10,0:04:33.23,Default,,0000,0000,0000,,Yeah, I figured fixing the values might\Nhelp make the choices more difficult.
+Dialogue: 0,0:04:33.23,0:04:41.11,Default,,0000,0000,0000,,I see... This forces you to strategize\Non when to buy and when to save up.
+Dialogue: 0,0:04:41.11,0:04:43.20,Default,,0000,0000,0000,,Good thinking, Midori-{\i1}chan{\i0}.
+Dialogue: 0,0:04:43.20,0:04:45.82,Default,,0000,0000,0000,,Yes, I made a lot of adjustments.
+Dialogue: 0,0:04:45.82,0:04:51.00,Default,,0000,0000,0000,,The basic flow is the same, but I see\Nthat it's evolved a lot from before.
+Dialogue: 0,0:04:51.00,0:04:54.67,Default,,0000,0000,0000,,This looks like lots of fun!\NLet's play right away!
+Dialogue: 0,0:04:54.67,0:04:57.29,Default,,0000,0000,0000,,Okay, time to give it a try!
+Dialogue: 0,0:04:57.29,0:04:59.05,Default,,0000,0000,0000,,Yes!
+Dialogue: 0,0:05:02.51,0:05:04.97,Default,,0000,0000,0000,,Okay, we've all placed our workers.
+Dialogue: 0,0:05:04.97,0:05:11.27,Default,,0000,0000,0000,,Me first! I got paid, so I'll buy this table!
+Dialogue: 0,0:05:11.27,0:05:14.44,Default,,0000,0000,0000,,Well, I'll buy this sofa then.
+Dialogue: 0,0:05:14.44,0:05:17.48,Default,,0000,0000,0000,,I'll take seven gold and pass.
+Dialogue: 0,0:05:17.48,0:05:19.77,Default,,0000,0000,0000,,That's the end of round one.
+Dialogue: 0,0:05:27.82,0:05:31.04,Default,,0000,0000,0000,,And finally, add up the bonus points...
+Dialogue: 0,0:05:31.04,0:05:38.92,Default,,0000,0000,0000,,Aya, 92 points. Emmy, 84 points.\NMiki, 84 points. Manager, 79 points.
+Dialogue: 0,0:05:38.92,0:05:43.96,Default,,0000,0000,0000,,So... that's the game. What do you think?
+Dialogue: 0,0:05:43.96,0:05:48.09,Default,,0000,0000,0000,,Incredible, Midori-{\i1}chan{\i0}!\NThis is totally a proper game!
+Dialogue: 0,0:05:48.09,0:05:51.76,Default,,0000,0000,0000,,Yes, it's much more fun than before!
+Dialogue: 0,0:05:51.76,0:05:53.14,Default,,0000,0000,0000,,How about you, Emmy?
+Dialogue: 0,0:05:53.14,0:05:57.69,Default,,0000,0000,0000,,Yes, it's a very cleanly designed game,\Nvery much like Midori herself.
+Dialogue: 0,0:05:57.69,0:05:59.56,Default,,0000,0000,0000,,It's super, super great, Midori-{\i1}chan{\i0}!
+Dialogue: 0,0:05:59.56,0:06:02.53,Default,,0000,0000,0000,,You'll make it in the\Ncompetition, too, for sure!
+Dialogue: 0,0:06:03.94,0:06:05.53,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}?
+Dialogue: 0,0:06:05.53,0:06:07.41,Default,,0000,0000,0000,,What do you think, Manager?
+Dialogue: 0,0:06:07.41,0:06:09.95,Default,,0000,0000,0000,,Yes, I am surprised.
+Dialogue: 0,0:06:09.95,0:06:15.91,Default,,0000,0000,0000,,When I first tried it, it was full of holes.\NThe improvement is huge.
+Dialogue: 0,0:06:15.91,0:06:17.46,Default,,0000,0000,0000,,But...
+Dialogue: 0,0:06:18.71,0:06:22.67,Default,,0000,0000,0000,,...it probably still isn't going\Nto get far in the competition.
+Dialogue: 0,0:06:22.67,0:06:26.88,Default,,0000,0000,0000,,This game is too neatly put together,\Nfor better and for worse.
+Dialogue: 0,0:06:26.88,0:06:31.80,Default,,0000,0000,0000,,What?! Manager, what do you mean?!\NThis game can't compete?!
+Dialogue: 0,0:06:31.80,0:06:32.93,Default,,0000,0000,0000,,It's okay, Aya.
+Dialogue: 0,0:06:32.93,0:06:34.89,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}... But...
+Dialogue: 0,0:06:34.89,0:06:36.52,Default,,0000,0000,0000,,It's fine.
+Dialogue: 0,0:06:36.52,0:06:40.69,Default,,0000,0000,0000,,I also felt there was something off\Nwhile I was making it.
+Dialogue: 0,0:06:40.69,0:06:46.24,Default,,0000,0000,0000,,Like the manager said, this game\Nis still missing something crucial.
+Dialogue: 0,0:06:46.24,0:06:47.86,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}...
+Dialogue: 0,0:06:47.86,0:06:51.37,Default,,0000,0000,0000,,That said, there's no need to rush this.
+Dialogue: 0,0:06:51.37,0:06:56.33,Default,,0000,0000,0000,,You're still a first-year high school\Nstudent. You've come quite far.
+Dialogue: 0,0:06:56.33,0:06:58.83,Default,,0000,0000,0000,,Don't worry about the competition.\NJust take your time and--
+Dialogue: 0,0:06:58.83,0:07:00.12,Default,,0000,0000,0000,,No, I can't do that!
+Dialogue: 0,0:07:00.12,0:07:02.00,Default,,0000,0000,0000,,What?!
+Dialogue: 0,0:07:02.00,0:07:06.17,Default,,0000,0000,0000,,That would mean I ran away again...
+Dialogue: 0,0:07:06.17,0:07:07.80,Default,,0000,0000,0000,,Ran away from him...
+Dialogue: 0,0:07:10.09,0:07:14.18,Default,,0000,0000,0000,,Don't overthink this.
+Dialogue: 0,0:07:14.18,0:07:15.77,Default,,0000,0000,0000,,Emmy...?
+Dialogue: 0,0:07:15.77,0:07:21.06,Default,,0000,0000,0000,,When I make games, I also run into moments\Nwhere it doesn't come out as imagined.
+Dialogue: 0,0:07:21.06,0:07:23.81,Default,,0000,0000,0000,,When that happens, I think in simple terms.
+Dialogue: 0,0:07:23.81,0:07:25.11,Default,,0000,0000,0000,,Simple...
+Dialogue: 0,0:07:25.11,0:07:29.82,Default,,0000,0000,0000,,Yes! Just do all the things you want to do!
+Dialogue: 0,0:07:30.86,0:07:34.53,Default,,0000,0000,0000,,All of the things I want to do...?
+Dialogue: 0,0:07:34.53,0:07:41.12,Default,,0000,0000,0000,,Huh? What did I originally want\Nto accomplish by making this game...?
+Dialogue: 0,0:07:42.21,0:07:43.50,Default,,0000,0000,0000,,What...?
+Dialogue: 0,0:07:43.50,0:07:46.38,Default,,0000,0000,0000,,{\an8}"4 years ago" {\an}
+Dialogue: 0,0:07:46.38,0:07:47.96,Default,,0000,0000,0000,,{\an8}"4 years ago"\NThe showroom for the furniture\Ncompany that my dad owns...{\an}
+Dialogue: 0,0:07:47.96,0:07:49.55,Default,,0000,0000,0000,,{\an8}The showroom for the furniture\Ncompany that my dad owns...{\an}
+Dialogue: 0,0:07:49.55,0:07:54.01,Default,,0000,0000,0000,,It has been my favorite place\Nsince I was very small.
+Dialogue: 0,0:07:54.01,0:07:56.10,Default,,0000,0000,0000,,Miss Midori!
+Dialogue: 0,0:07:56.10,0:07:57.43,Default,,0000,0000,0000,,Sakamoto.
+Dialogue: 0,0:07:57.43,0:08:00.02,Default,,0000,0000,0000,,Are you alone? Is your father with you?
+Dialogue: 0,0:08:00.02,0:08:02.98,Default,,0000,0000,0000,,No, and it doesn't matter\Nwhether he's here or not.
+Dialogue: 0,0:08:02.98,0:08:06.36,Default,,0000,0000,0000,,Oh, you must have had a disagreement again.
+Dialogue: 0,0:08:06.36,0:08:10.86,Default,,0000,0000,0000,,In that case, allow me\Nto cast a fun spell on you.
+Dialogue: 0,0:08:10.86,0:08:14.78,Default,,0000,0000,0000,,A spell? How old do you think I am?
+Dialogue: 0,0:08:14.78,0:08:17.20,Default,,0000,0000,0000,,I'm not a child anymore.
+Dialogue: 0,0:08:17.20,0:08:21.96,Default,,0000,0000,0000,,Please, indulge me. Give this a try.
+Dialogue: 0,0:08:21.96,0:08:24.96,Default,,0000,0000,0000,,I have one just like this at home...
+Dialogue: 0,0:08:28.92,0:08:31.13,Default,,0000,0000,0000,,How does it feel?
+Dialogue: 0,0:08:31.13,0:08:33.51,Default,,0000,0000,0000,,It's... not bad.
+Dialogue: 0,0:08:35.34,0:08:38.51,Default,,0000,0000,0000,,I am glad that it suits you.
+Dialogue: 0,0:08:39.93,0:08:42.64,Default,,0000,0000,0000,,Sakamoto's recommendations are flawless.
+Dialogue: 0,0:08:42.64,0:08:44.73,Default,,0000,0000,0000,,Dad always brags about how
+Dialogue: 0,0:08:44.73,0:08:49.44,Default,,0000,0000,0000,,you're the best floor master and\Ninterior coordinator in the industry.
+Dialogue: 0,0:08:49.44,0:08:52.03,Default,,0000,0000,0000,,I am unworthy of such kind words.
+Dialogue: 0,0:08:52.03,0:08:56.16,Default,,0000,0000,0000,,Don't be modest. Is this a new sofa?
+Dialogue: 0,0:08:56.16,0:08:58.91,Default,,0000,0000,0000,,Yes, it is from Germany.
+Dialogue: 0,0:08:58.91,0:09:00.54,Default,,0000,0000,0000,,What is striking about this piece is how,
+Dialogue: 0,0:09:00.54,0:09:04.25,Default,,0000,0000,0000,,in pursuit of functional perfection,\Nit has arrived at a bold new aesthetic--
+Dialogue: 0,0:09:04.25,0:09:07.75,Default,,0000,0000,0000,,Sakamoto, you really love furniture, don't you?
+Dialogue: 0,0:09:07.75,0:09:11.38,Default,,0000,0000,0000,,Yes, I find it is my true calling.
+Dialogue: 0,0:09:11.38,0:09:13.97,Default,,0000,0000,0000,,Such an exaggeration.
+Dialogue: 0,0:09:13.97,0:09:17.93,Default,,0000,0000,0000,,Oh, no, I am not exaggerating.
+Dialogue: 0,0:09:17.93,0:09:24.77,Default,,0000,0000,0000,,No matter how much one loves furniture,\Nthere's only so much a person can buy.
+Dialogue: 0,0:09:24.77,0:09:31.11,Default,,0000,0000,0000,,But in this profession, I can lay out all\Nof this furniture in any way I please.
+Dialogue: 0,0:09:31.11,0:09:35.65,Default,,0000,0000,0000,,It is a luxury no ordinary person can enjoy.
+Dialogue: 0,0:09:35.65,0:09:41.16,Default,,0000,0000,0000,,Therefore, my work is,\Nwithout a doubt, what I live for.
+Dialogue: 0,0:09:41.16,0:09:43.08,Default,,0000,0000,0000,,What you live for...?
+Dialogue: 0,0:09:49.79,0:09:54.30,Default,,0000,0000,0000,,All of the furniture here were picked\Nby my dad according to his tastes.
+Dialogue: 0,0:09:54.30,0:09:57.30,Default,,0000,0000,0000,,If I could choose for myself...
+Dialogue: 0,0:09:57.30,0:10:01.01,Default,,0000,0000,0000,,...I'd choose this desk... and this chair!
+Dialogue: 0,0:10:02.43,0:10:04.06,Default,,0000,0000,0000,,{\an8}"Price: 270,000 Yen (+ Tax)"\N"Number to purchase: 1"\N"Color: (Choose a color)"\NThis chair is 270,000 yen?!{\an}
+Dialogue: 0,0:10:04.06,0:10:06.31,Default,,0000,0000,0000,,{\an8}"Price: 270,000 Yen (+ Tax)"\N"Number to purchase: 1"\N\NThis chair is 270,000 yen?!{\an}
+Dialogue: 0,0:10:06.31,0:10:07.10,Default,,0000,0000,0000,,{\an8}And the desk...{\an}
+Dialogue: 0,0:10:07.10,0:10:08.06,Default,,0000,0000,0000,,{\an8}"Price: 450,000 Yen (+ Tax)"\N"Number to purchase: 1"\NAnd the desk...{\an}
+Dialogue: 0,0:10:08.06,0:10:10.06,Default,,0000,0000,0000,,{\an8}"Price: 450,000 Yen (+ Tax)"\N"Number to purchase: 1"\NFour hundred fifty thousand yen?!{\an}
+Dialogue: 0,0:10:10.06,0:10:15.19,Default,,0000,0000,0000,,Wow, I never knew good\Nfurniture could be this expensive.
+Dialogue: 0,0:10:15.19,0:10:18.16,Default,,0000,0000,0000,,I grew up around them\Nwithout even thinking about it.
+Dialogue: 0,0:10:19.49,0:10:22.12,Default,,0000,0000,0000,,Sakamoto is right.
+Dialogue: 0,0:10:22.12,0:10:28.46,Default,,0000,0000,0000,,But... if I could, one day,\Nput any furniture I want, wherever I want...
+Dialogue: 0,0:10:28.46,0:10:32.59,Default,,0000,0000,0000,,...that would really\Nbe a luxury, right, Sakamoto?
+Dialogue: 0,0:10:34.80,0:10:38.88,Default,,0000,0000,0000,,Place furniture freely...
+Dialogue: 0,0:10:38.88,0:10:39.72,Default,,0000,0000,0000,,Oh!
+Dialogue: 0,0:10:39.72,0:10:41.76,Default,,0000,0000,0000,,Wh-What is it, Midori-{\i1}chan{\i0}?!
+Dialogue: 0,0:10:41.76,0:10:43.97,Default,,0000,0000,0000,,You startled me...
+Dialogue: 0,0:10:43.97,0:10:48.60,Default,,0000,0000,0000,,That's it... How did I forget?
+Dialogue: 0,0:10:48.60,0:10:51.11,Default,,0000,0000,0000,,The thing I really wanted to do.
+Dialogue: 0,0:10:53.36,0:10:56.90,Default,,0000,0000,0000,,This game is only half done at this point.
+Dialogue: 0,0:11:10.54,0:11:11.33,Default,,0000,0000,0000,,"Class 1-3"
+Dialogue: 0,0:11:11.33,0:11:11.75,Default,,0000,0000,0000,,"Class 1-3"\N\N--If the remainder is 13x minus 5,\Nwhat is the value of A?
+Dialogue: 0,0:11:11.75,0:11:12.46,Default,,0000,0000,0000,,"Class 1-3"\N--Seriously?\N--If the remainder is 13x minus 5,\Nwhat is the value of A?
+Dialogue: 0,0:11:12.46,0:11:13.09,Default,,0000,0000,0000,,--Seriously?\N--If the remainder is 13x minus 5,\Nwhat is the value of A?
+Dialogue: 0,0:11:13.09,0:11:16.01,Default,,0000,0000,0000,,--Midori-{\i1}chan {\i0}is completely asleep?\N--If the remainder is 13x minus 5,\Nwhat is the value of A?
+Dialogue: 0,0:11:16.01,0:11:17.01,Default,,0000,0000,0000,,--Midori-{\i1}chan {\i0}is completely asleep?\N--So who can answer this question...?
+Dialogue: 0,0:11:17.01,0:11:19.51,Default,,0000,0000,0000,,--So who can answer this question...?
+Dialogue: 0,0:11:18.34,0:11:19.76,Default,,0000,0000,0000,,Ono?
+Dialogue: 0,0:11:22.72,0:11:27.27,Default,,0000,0000,0000,,A equals open parentheses 4x cubed\Nminus x squared plus 4x squared
+Dialogue: 0,0:11:27.27,0:11:30.90,Default,,0000,0000,0000,,minus x minus 12x plus 3 close parentheses
+Dialogue: 0,0:11:30.90,0:11:36.78,Default,,0000,0000,0000,,plus 13x minus 5 equals 4x cubed\Nplus 3x squared minus 2.
+Dialogue: 0,0:11:36.78,0:11:38.61,Default,,0000,0000,0000,,Good, correct.
+Dialogue: 0,0:11:39.70,0:11:42.66,Default,,0000,0000,0000,,Whoa! Nice, Ono! Impressive...
+Dialogue: 0,0:11:56.05,0:11:56.92,Default,,0000,0000,0000,,{\an8}"Class 1-5" {\an}
+Dialogue: 0,0:11:56.92,0:11:57.96,Default,,0000,0000,0000,,{\an8}"Class 1-5"\NMidori is behaving weirdly?{\an}
+Dialogue: 0,0:11:57.96,0:11:59.01,Default,,0000,0000,0000,,{\an8}Midori is behaving weirdly?{\an}
+Dialogue: 0,0:11:59.01,0:12:00.59,Default,,0000,0000,0000,,Yeah, Emmy!
+Dialogue: 0,0:12:00.59,0:12:06.68,Default,,0000,0000,0000,,She won't play with us at all,\Nalways looks sleepy and distant...
+Dialogue: 0,0:12:06.68,0:12:09.48,Default,,0000,0000,0000,,Lots of things are weird about her!
+Dialogue: 0,0:12:09.48,0:12:11.89,Default,,0000,0000,0000,,That's not the Midori-{\i1}chan {\i0}we know!
+Dialogue: 0,0:12:13.15,0:12:15.65,Default,,0000,0000,0000,,It's okay.
+Dialogue: 0,0:12:15.65,0:12:18.07,Default,,0000,0000,0000,,Let's give her some space for now.
+Dialogue: 0,0:12:18.07,0:12:21.57,Default,,0000,0000,0000,,She should bring us a really fun game soon.
+Dialogue: 0,0:12:25.95,0:12:29.16,Default,,0000,0000,0000,,I have been awaiting your arrival, Miss Midori.
+Dialogue: 0,0:12:30.37,0:12:33.54,Default,,0000,0000,0000,,Sorry to bother you during\Nwork hours, Sakamoto.
+Dialogue: 0,0:12:33.54,0:12:36.29,Default,,0000,0000,0000,,I just needed a few more photos...
+Dialogue: 0,0:12:37.75,0:12:38.88,Default,,0000,0000,0000,,Miss Midori?!
+Dialogue: 0,0:12:38.88,0:12:40.76,Default,,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:12:40.76,0:12:43.88,Default,,0000,0000,0000,,I'm fine, I just tripped on myself.
+Dialogue: 0,0:12:43.88,0:12:49.64,Default,,0000,0000,0000,,I hate to be presumptuous,\Nbut are you getting enough sleep lately?
+Dialogue: 0,0:12:49.64,0:12:52.39,Default,,0000,0000,0000,,You look unwell...
+Dialogue: 0,0:12:52.39,0:12:54.81,Default,,0000,0000,0000,,I might not have slept for a couple of days.
+Dialogue: 0,0:12:54.81,0:12:56.23,Default,,0000,0000,0000,,Miss Midori!
+Dialogue: 0,0:12:56.23,0:13:00.40,Default,,0000,0000,0000,,I'm fine. I feel sharper than ever.
+Dialogue: 0,0:13:00.40,0:13:02.32,Default,,0000,0000,0000,,But...
+Dialogue: 0,0:13:02.32,0:13:03.53,Default,,0000,0000,0000,,Hey, Sakamoto.
+Dialogue: 0,0:13:03.53,0:13:04.57,Default,,0000,0000,0000,,Yes...?
+Dialogue: 0,0:13:04.57,0:13:09.41,Default,,0000,0000,0000,,You once said that furniture\Nis what you live for, right?
+Dialogue: 0,0:13:09.41,0:13:13.91,Default,,0000,0000,0000,,I used to think you were\Nexaggerating, but now I understand.
+Dialogue: 0,0:13:15.21,0:13:19.50,Default,,0000,0000,0000,,I found one, too--a "thing to live for."
+Dialogue: 0,0:13:20.96,0:13:23.92,Default,,0000,0000,0000,,Somewhere in my mind,\NI was trapped into thinking
+Dialogue: 0,0:13:23.92,0:13:27.55,Default,,0000,0000,0000,,that a professional's game\Nshould be a certain way.
+Dialogue: 0,0:13:27.55,0:13:34.23,Default,,0000,0000,0000,,Because of that, I left my own\Ndesires out of the equation.
+Dialogue: 0,0:13:34.23,0:13:39.23,Default,,0000,0000,0000,,Emmy is right. This is my game.
+Dialogue: 0,0:13:39.23,0:13:43.94,Default,,0000,0000,0000,,I'm allowed to pack it full\Nof the things I want to do!
+Dialogue: 0,0:13:46.74,0:13:50.28,Default,,0000,0000,0000,,Is Midori-{\i1}chan {\i0}okay?
+Dialogue: 0,0:13:50.28,0:13:53.00,Default,,0000,0000,0000,,She's been out with a cold for three days...
+Dialogue: 0,0:13:53.00,0:13:55.25,Default,,0000,0000,0000,,And she's been behaving weirdly.
+Dialogue: 0,0:13:55.25,0:13:57.88,Default,,0000,0000,0000,,I... I'm going to go see Midori-{\i1}chan{\i0}!
+Dialogue: 0,0:13:57.88,0:13:59.75,Default,,0000,0000,0000,,I'm coming, too!
+Dialogue: 0,0:13:59.75,0:14:01.84,Default,,0000,0000,0000,,Both of you, calm down.
+Dialogue: 0,0:14:01.84,0:14:04.05,Default,,0000,0000,0000,,Let's all visit her together.
+Dialogue: 0,0:14:06.59,0:14:09.68,Default,,0000,0000,0000,,The snow is heavy this year...
+Dialogue: 0,0:14:09.68,0:14:12.72,Default,,0000,0000,0000,,Oh, good, you're all here.
+Dialogue: 0,0:14:17.81,0:14:20.73,Default,,0000,0000,0000,,What are you doing, Aya?
+Dialogue: 0,0:14:20.73,0:14:24.49,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}, you idiot!\NWhat were you doing?!
+Dialogue: 0,0:14:24.49,0:14:26.20,Default,,0000,0000,0000,,A-Aya?
+Dialogue: 0,0:14:26.20,0:14:28.49,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}, are you okay now?
+Dialogue: 0,0:14:28.49,0:14:30.12,Default,,0000,0000,0000,,Miki...
+Dialogue: 0,0:14:30.12,0:14:34.58,Default,,0000,0000,0000,,I'm sorry, I might have lost sight\Nof my surroundings for a bit.
+Dialogue: 0,0:14:34.58,0:14:37.04,Default,,0000,0000,0000,,My cold is better now, too, so...
+Dialogue: 0,0:14:37.04,0:14:41.38,Default,,0000,0000,0000,,It seems like you've finished it, Midori.
+Dialogue: 0,0:14:41.38,0:14:43.38,Default,,0000,0000,0000,,Yes, finally.
+Dialogue: 0,0:14:43.38,0:14:47.76,Default,,0000,0000,0000,,Finished? You mean...
+Dialogue: 0,0:14:50.09,0:14:52.68,Default,,0000,0000,0000,,Furniture tokens! So cute!
+Dialogue: 0,0:14:52.68,0:14:54.93,Default,,0000,0000,0000,,Did you make all of these yourself?!
+Dialogue: 0,0:14:54.93,0:14:57.69,Default,,0000,0000,0000,,Yes, based on some photos I took.
+Dialogue: 0,0:14:57.69,0:15:00.86,Default,,0000,0000,0000,,It must have been a lot\Nof work to make so many.
+Dialogue: 0,0:15:00.86,0:15:04.03,Default,,0000,0000,0000,,Seriously, a lot. So we choose from here?
+Dialogue: 0,0:15:04.03,0:15:08.11,Default,,0000,0000,0000,,Yes, this is the shop.\NIt's a bit awkward looking, but...
+Dialogue: 0,0:15:08.11,0:15:10.28,Default,,0000,0000,0000,,And, here.
+Dialogue: 0,0:15:10.28,0:15:13.70,Default,,0000,0000,0000,,Ah! This board is a room!
+Dialogue: 0,0:15:13.70,0:15:21.04,Default,,0000,0000,0000,,And you buy furniture from the shop board\Nand put it on your room board.
+Dialogue: 0,0:15:21.04,0:15:25.34,Default,,0000,0000,0000,,By buying more furniture...
+Dialogue: 0,0:15:25.34,0:15:28.63,Default,,0000,0000,0000,,Wow! You can really build a room!
+Dialogue: 0,0:15:28.63,0:15:33.43,Default,,0000,0000,0000,,A game where you can choose the furniture\Nthat you like to make a unique room.
+Dialogue: 0,0:15:33.43,0:15:39.81,Default,,0000,0000,0000,,That's the original intent of the game\Nwhen I first decided to make it.
+Dialogue: 0,0:15:39.81,0:15:41.06,Default,,0000,0000,0000,,What do you think?
+Dialogue: 0,0:15:41.06,0:15:43.15,Default,,0000,0000,0000,,This looks like lots of fun!
+Dialogue: 0,0:15:43.15,0:15:46.53,Default,,0000,0000,0000,,Yes! The boards, the tokens, they're all great.
+Dialogue: 0,0:15:46.53,0:15:49.65,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}! Let's play!
+Dialogue: 0,0:15:49.65,0:15:52.82,Default,,0000,0000,0000,,Really? Okay...
+Dialogue: 0,0:15:52.82,0:15:55.91,Default,,0000,0000,0000,,The basic flow is the same as before.
+Dialogue: 0,0:15:55.91,0:16:02.00,Default,,0000,0000,0000,,On your turn, place your marker and\Ndetermine your income and purchase order.
+Dialogue: 0,0:16:02.00,0:16:03.50,Default,,0000,0000,0000,,Next is shopping.
+Dialogue: 0,0:16:04.54,0:16:06.21,Default,,0000,0000,0000,,What is this black piece?
+Dialogue: 0,0:16:06.21,0:16:07.59,Default,,0000,0000,0000,,That is an existing customer.
+Dialogue: 0,0:16:07.59,0:16:11.43,Default,,0000,0000,0000,,You can't shop in a store that\Nalready has a customer in it.
+Dialogue: 0,0:16:11.43,0:16:17.89,Default,,0000,0000,0000,,The black piece moves every round,\Nso you have to time your shopping correctly.
+Dialogue: 0,0:16:17.89,0:16:21.27,Default,,0000,0000,0000,,So if you can't shop in a store\Nthat already has a customer...
+Dialogue: 0,0:16:21.27,0:16:26.02,Default,,0000,0000,0000,,Yes, so naturally, you can't go into\Nthe same store as another player.
+Dialogue: 0,0:16:26.02,0:16:27.98,Default,,0000,0000,0000,,I knew it...
+Dialogue: 0,0:16:27.98,0:16:31.74,Default,,0000,0000,0000,,So you need to make the first move\Nin order to get what you want...
+Dialogue: 0,0:16:31.74,0:16:33.91,Default,,0000,0000,0000,,It's a shopping race!
+Dialogue: 0,0:16:33.91,0:16:39.83,Default,,0000,0000,0000,,This time, if someone purchases\Nten items, the game is over.
+Dialogue: 0,0:16:39.83,0:16:44.21,Default,,0000,0000,0000,,By the way, the person who buys\Nten items gets a ten point bonus!
+Dialogue: 0,0:16:44.21,0:16:48.46,Default,,0000,0000,0000,,Now that there are so many choices,\Nit's hard to decide where to start...
+Dialogue: 0,0:16:48.46,0:16:50.97,Default,,0000,0000,0000,,That's why I came up with these.
+Dialogue: 0,0:16:50.97,0:16:53.09,Default,,0000,0000,0000,,Hmm? What is it?
+Dialogue: 0,0:16:53.09,0:16:55.01,Default,,0000,0000,0000,,Catalog cards.
+Dialogue: 0,0:16:55.01,0:16:56.05,Default,,0000,0000,0000,,If you can get all the items written on\Nthe card, you get a bonus added to your score.
+Dialogue: 0,0:16:56.05,0:17:02.02,Default,,0000,0000,0000,,"Relaxing Room"\N"Sofa" "Rug"\NIf you can get all the items written on\Nthe card, you get a bonus added to your score.
+Dialogue: 0,0:17:02.02,0:17:06.15,Default,,0000,0000,0000,,These cards must have\Nbeen tough to make, Midori.
+Dialogue: 0,0:17:06.15,0:17:09.86,Default,,0000,0000,0000,,Can you tell?! Just by looking at it?!\NI knew you'd get it, Emmy!
+Dialogue: 0,0:17:09.86,0:17:13.24,Default,,0000,0000,0000,,Yes, making the adjustments on\Nthose cards was the hardest part.
+Dialogue: 0,0:17:13.24,0:17:14.61,Default,,0000,0000,0000,,I see...
+Dialogue: 0,0:17:14.61,0:17:18.33,Default,,0000,0000,0000,,Midori-{\i1}chan {\i0}and Emmy\Nunderstand each other quite well.
+Dialogue: 0,0:17:18.33,0:17:20.91,Default,,0000,0000,0000,,Time to play-test!
+Dialogue: 0,0:17:22.00,0:17:24.37,Default,,0000,0000,0000,,Let's start!
+Dialogue: 0,0:17:24.37,0:17:26.17,Default,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:17:29.88,0:17:35.09,Default,,0000,0000,0000,,Okay, me first.\NI get six gold and buy this rug...
+Dialogue: 0,0:17:35.09,0:17:38.76,Default,,0000,0000,0000,,It's like the time I moved here!
+Dialogue: 0,0:17:38.76,0:17:42.89,Default,,0000,0000,0000,,I had no furniture so my room was huge!
+Dialogue: 0,0:17:42.89,0:17:45.64,Default,,0000,0000,0000,,Okay, I choose this sofa.
+Dialogue: 0,0:17:45.64,0:17:47.98,Default,,0000,0000,0000,,Oh, that sofa is cute!
+Dialogue: 0,0:17:47.98,0:17:50.11,Default,,0000,0000,0000,,An Asian style!
+Dialogue: 0,0:17:52.11,0:17:56.28,Default,,0000,0000,0000,,Midori and I just get money and pass.
+Dialogue: 0,0:17:56.28,0:17:58.28,Default,,0000,0000,0000,,Neither of you are shopping?
+Dialogue: 0,0:17:58.28,0:18:03.12,Default,,0000,0000,0000,,No. Saving money to buy expensive\Nfurniture gets you more points.
+Dialogue: 0,0:18:03.12,0:18:04.41,Default,,0000,0000,0000,,Huh?!
+Dialogue: 0,0:18:04.41,0:18:06.00,Default,,0000,0000,0000,,She's right...!
+Dialogue: 0,0:18:06.00,0:18:07.58,Default,,0000,0000,0000,,I didn't notice...
+Dialogue: 0,0:18:07.58,0:18:11.34,Default,,0000,0000,0000,,Wait, this cabinet is 14 points?!
+Dialogue: 0,0:18:11.34,0:18:13.42,Default,,0000,0000,0000,,I... I have to save...
+Dialogue: 0,0:18:13.42,0:18:16.43,Default,,0000,0000,0000,,Calm down, both of you.
+Dialogue: 0,0:18:16.43,0:18:18.97,Default,,0000,0000,0000,,Buying expensive furniture is risky, too.
+Dialogue: 0,0:18:18.97,0:18:20.14,Default,,0000,0000,0000,,Risky?
+Dialogue: 0,0:18:20.14,0:18:25.06,Default,,0000,0000,0000,,Yes. This game is over\Nwhen someone buys ten things.
+Dialogue: 0,0:18:25.06,0:18:26.35,Default,,0000,0000,0000,,In other words...
+Dialogue: 0,0:18:26.35,0:18:30.56,Default,,0000,0000,0000,,I see, if the game ends\Nwhile you're saving up...
+Dialogue: 0,0:18:30.56,0:18:33.36,Default,,0000,0000,0000,,Yes, that would be disastrous.
+Dialogue: 0,0:18:33.36,0:18:39.66,Default,,0000,0000,0000,,And there's that ten point bonus for\Nhaving the largest amount of furniture...
+Dialogue: 0,0:18:39.66,0:18:44.75,Default,,0000,0000,0000,,I get it! So you could try to just buy\Na lot of cheap stuff to win early...
+Dialogue: 0,0:18:44.75,0:18:45.62,Default,,0000,0000,0000,,Could work.
+Dialogue: 0,0:18:45.62,0:18:47.79,Default,,0000,0000,0000,,Oh, but there's also the catalog cards...
+Dialogue: 0,0:18:47.79,0:18:50.84,Default,,0000,0000,0000,,Oh, that bonus, too!
+Dialogue: 0,0:18:50.84,0:18:53.34,Default,,0000,0000,0000,,We'd need to get these bonuses, too,\Nin order to win, right?
+Dialogue: 0,0:18:53.34,0:18:55.84,Default,,0000,0000,0000,,Wait, so I have to save money after all!
+Dialogue: 0,0:18:55.84,0:18:59.05,Default,,0000,0000,0000,,Start off by getting the\Nitems on the catalogs, and...
+Dialogue: 0,0:18:59.05,0:18:59.72,Default,,0000,0000,0000,,--Would I have time to save money...?
+Dialogue: 0,0:18:59.72,0:19:01.18,Default,,0000,0000,0000,,--They're all strategizing...\N--Would I have time to save money...?
+Dialogue: 0,0:19:01.18,0:19:02.47,Default,,0000,0000,0000,,--What if I want the same\Nthings as the others...?
+Dialogue: 0,0:19:02.47,0:19:03.76,Default,,0000,0000,0000,,--They're totally engrossed in my game!\N--What if I want the same\Nthings as the others...?
+Dialogue: 0,0:19:03.76,0:19:06.35,Default,,0000,0000,0000,,--They're totally engrossed in my game!\N--I already know what I want to buy!
+Dialogue: 0,0:19:06.35,0:19:08.77,Default,,0000,0000,0000,,--I'm so glad...\N--Hmm, what to do...
+Dialogue: 0,0:19:08.77,0:19:12.94,Default,,0000,0000,0000,,I'm so incredibly happy right now!
+Dialogue: 0,0:19:15.44,0:19:17.24,Default,,0000,0000,0000,,Game over!
+Dialogue: 0,0:19:17.24,0:19:20.70,Default,,0000,0000,0000,,I couldn't get the cabinet after all!
+Dialogue: 0,0:19:20.70,0:19:22.91,Default,,0000,0000,0000,,Let's add up the bonuses...
+Dialogue: 0,0:19:22.91,0:19:31.17,Default,,0000,0000,0000,,Miki, 82 points. Emmy, 84 points.\NAya, 84 as well. I got 92 points...
+Dialogue: 0,0:19:31.17,0:19:34.88,Default,,0000,0000,0000,,What?! You won by a huge margin? Not fair!
+Dialogue: 0,0:19:34.88,0:19:39.22,Default,,0000,0000,0000,,I can't help it. I made this game, so...
+Dialogue: 0,0:19:40.18,0:19:41.80,Default,,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:19:41.80,0:19:42.68,Default,,0000,0000,0000,,Oh, right...
+Dialogue: 0,0:19:42.68,0:19:43.51,Default,,0000,0000,0000,,Yes!
+Dialogue: 0,0:19:43.51,0:19:46.18,Default,,0000,0000,0000,,Midori-{\i1}chan {\i0}made this game!
+Dialogue: 0,0:19:46.18,0:19:50.56,Default,,0000,0000,0000,,That totally slipped our minds,\Nwe were so engrossed in the game.
+Dialogue: 0,0:19:50.56,0:19:53.02,Default,,0000,0000,0000,,S-Stop flattering me...
+Dialogue: 0,0:19:53.02,0:19:56.19,Default,,0000,0000,0000,,This is not flattery, Midori.
+Dialogue: 0,0:19:56.19,0:19:59.53,Default,,0000,0000,0000,,There are many different\Nchoices and lots of freedom.
+Dialogue: 0,0:19:59.53,0:20:01.28,Default,,0000,0000,0000,,This is truly a good game.
+Dialogue: 0,0:20:01.28,0:20:05.08,Default,,0000,0000,0000,,Yes, there are so many more ways to\Nplay than the previous version. It's fun!
+Dialogue: 0,0:20:05.08,0:20:09.66,Default,,0000,0000,0000,,Yeah, it's awesome that\Nyou made this all by yourself!
+Dialogue: 0,0:20:09.66,0:20:11.58,Default,,0000,0000,0000,,By myself...?
+Dialogue: 0,0:20:11.58,0:20:14.63,Default,,0000,0000,0000,,No, that's not it.
+Dialogue: 0,0:20:14.63,0:20:17.63,Default,,0000,0000,0000,,I couldn't have made this game alone.
+Dialogue: 0,0:20:17.63,0:20:18.59,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:18.59,0:20:22.13,Default,,0000,0000,0000,,It's all thanks to you. Thank you very much.
+Dialogue: 0,0:20:22.13,0:20:25.47,Default,,0000,0000,0000,,That's not true... Right?
+Dialogue: 0,0:20:25.47,0:20:30.48,Default,,0000,0000,0000,,We didn't know you were\Nworking on this while you were out...
+Dialogue: 0,0:20:30.48,0:20:34.40,Default,,0000,0000,0000,,Yeah. We didn't help at all...
+Dialogue: 0,0:20:34.40,0:20:37.98,Default,,0000,0000,0000,,What are you talking about?\NYou played with me!
+Dialogue: 0,0:20:37.98,0:20:39.74,Default,,0000,0000,0000,,But that's normal--
+Dialogue: 0,0:20:39.74,0:20:43.82,Default,,0000,0000,0000,,Those normal things\Nare exactly what I needed!
+Dialogue: 0,0:20:43.82,0:20:49.00,Default,,0000,0000,0000,,Without someone to play with,\NI wouldn't have been able to move forward.
+Dialogue: 0,0:20:49.00,0:20:50.54,Default,,0000,0000,0000,,Midori-{\i1}chan{\i0}...
+Dialogue: 0,0:20:50.54,0:20:53.87,Default,,0000,0000,0000,,Someone said, a while ago,
+Dialogue: 0,0:20:53.87,0:20:59.55,Default,,0000,0000,0000,,the game would never be completed\Nas long as I thought about it by myself.
+Dialogue: 0,0:20:59.55,0:21:02.80,Default,,0000,0000,0000,,At the time, I was just mad\Nat him and snapped back, but...
+Dialogue: 0,0:21:02.80,0:21:06.43,Default,,0000,0000,0000,,I think I understand what he meant now.
+Dialogue: 0,0:21:06.43,0:21:09.39,Default,,0000,0000,0000,,Who is he?
+Dialogue: 0,0:21:09.39,0:21:17.57,Default,,0000,0000,0000,,George Beresford. Making him play my game\Nis one of my goals for this competition.
+Dialogue: 0,0:21:17.57,0:21:21.36,Default,,0000,0000,0000,,Beresford...? The designer at Bad Dwarf?
+Dialogue: 0,0:21:21.36,0:21:23.36,Default,,0000,0000,0000,,You know him, Midori?
+Dialogue: 0,0:21:23.36,0:21:28.66,Default,,0000,0000,0000,,He's an old friend of the manager. He's an\Nannoying and stubborn old man, though.
+Dialogue: 0,0:21:28.66,0:21:32.71,Default,,0000,0000,0000,,Your dream is ahead of mine,\NMidori. I'm impressed!
+Dialogue: 0,0:21:32.71,0:21:38.00,Default,,0000,0000,0000,,No, it was only with your help that\NI was able to see what I really wanted.
+Dialogue: 0,0:21:38.00,0:21:40.55,Default,,0000,0000,0000,,It's you who is ahead of me.
+Dialogue: 0,0:21:40.55,0:21:42.63,Default,,0000,0000,0000,,Midori...
+Dialogue: 0,0:21:42.63,0:21:45.59,Default,,0000,0000,0000,,You both have great dreams, it's so cool!
+Dialogue: 0,0:21:45.59,0:21:46.84,Default,,0000,0000,0000,,Don't you think so, Miki-{\i1}chan{\i0}?
+Dialogue: 0,0:21:46.84,0:21:49.47,Default,,0000,0000,0000,,Y-Yeah, I think so, too.
+Dialogue: 0,0:21:49.47,0:21:52.31,Default,,0000,0000,0000,,What is this feeling...?
+Dialogue: 0,0:21:52.31,0:21:55.44,Default,,0000,0000,0000,,I'm happy for her, but also a little...
+Dialogue: 0,0:21:55.44,0:21:57.40,Default,,0000,0000,0000,,...sad?
+Dialogue: 0,0:23:29.99,0:23:30.78,Default,,0000,0000,0000,,{\an8}"Next Episode: The Place We All Love" {\an}
+Dialogue: 0,0:23:30.78,0:23:33.24,Default,,0000,0000,0000,,{\an8}"Next Episode: The Place We All Love"\NThis past year was lots of fun.{\an}
+Dialogue: 0,0:23:33.24,0:23:39.50,Default,,0000,0000,0000,,{\an8}"Next Episode: The Place We All Love"\NBut am I the only one who\Nwants to stay this way forever?{\an}
+
+ 
